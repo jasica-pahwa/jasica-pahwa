@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Jasica Pahwa 👋
 
-<!--
-**jasica-pahwa/jasica-pahwa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year CSE student  
+💻 Currently learning C, Python, Frontend Development  
+🤖 Interested in AI/ML and Full Stack Development  
+🌱 Building my coding skills one project at a time  
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- C
+- Python
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Learning
+- Data Structures in C
+- Operating Systems & Linux
+- Frontend Engineering
+- Foundations of AI Algorithms
+
+## 🎯 Goals for 2026
+- Build 5 solid beginner projects
+- Strengthen problem solving in C
+- Start full-stack development with Python
+- Explore AI/ML projects
+
+## 📫 Connect with me
+- LinkedIn: www.linkedin.com/in/jasica-pahwa08
+- Email: jasicapahwa@gmail.com
+
