@@ -1,6 +1,6 @@
 # Hi, I'm Jasica Pahwa 👋
 
-🎓 First-year CSE student  
+🎓 Second-year CSE student  
 💻 Currently learning C, Python, Frontend Development  
 🤖 Interested in AI/ML and Full Stack Development  
 🌱 Building my coding skills one project at a time  
